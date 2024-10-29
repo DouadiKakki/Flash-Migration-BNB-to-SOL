@@ -1,1 +1,1 @@
-BNB -> SOL Migration
+BNB -> SOL

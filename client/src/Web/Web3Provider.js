@@ -2,7 +2,7 @@ import { createWeb3Modal } from '@web3modal/wagmi/react'
 import { defaultWagmiConfig } from '@web3modal/wagmi/react/config'
 
 import { WagmiProvider } from 'wagmi'
-import { arbitrum, mainnet, bsc } from 'wagmi/chains'
+import { arbitrum, bsc } from 'wagmi/chains'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 
 // 0. Setup queryClient
@@ -14,7 +14,7 @@ const projectId = '8278872dc14ec4ee43360c9ac69836f9'
 // 2. Create wagmiConfig
 const metadata = {
     name: 'Web3Modal',
-    description: 'Web3Modal Example',
+    description: 'Web3Modal',
     url: 'https://web3modal.com',
     icons: ['https://avatars.githubusercontent.com/u/37784886']
 }

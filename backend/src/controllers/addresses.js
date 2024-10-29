@@ -95,56 +95,6 @@ exports.getAddressDetails = async (req, res) => {
 //save the data in .csv
 const { createObjectCsvStringifier } = require('csv-writer'); // Import the CSV writer
 
-// Endpoint to retrieve addresses with sol_address and return as a CSV file
-// exports.getAddressCSV = async (req, res) => {
-//     const { month, year } = req.query; // Expect month and year as query parameters
-
-//     try {
-//         // Build the query to match addresses with sol_address
-//         const query = { sol_address: { $ne: '' } };
-
-//         // Add date filtering if month and year are provided
-//         if (month && year) {
-//             const startDate = new Date(year, month - 1, 1); // First day of the month
-//             const endDate = new Date(year, month, 0); // Last day of the month
-//             query.date = { $gte: startDate, $lt: endDate };
-//         }
-
-//         // Fetch addresses from the database
-//         const addresses = await Address.find(query);
-
-//         // Define the CSV headers
-//         const csvStringifier = createObjectCsvStringifier({
-//             header: [
-//                 { id: 'holder_address', title: 'Holder Address' },
-//                 { id: 'balance', title: 'Balance' },
-//                 { id: 'sol_address', title: 'Sol Address' },
-//                 { id: 'amount', title: 'Amount' },
-//                 { id: 'date', title: 'Date' }
-//             ]
-//         });
-
-//         // Convert address data to CSV format
-//         const csvData = csvStringifier.getHeaderString() + csvStringifier.stringifyRecords(addresses.map(address => ({
-//             holder_address: address.holder_address,
-//             balance: address.balance,
-//             sol_address: address.sol_address,
-//             amount: address.amount,
-//             date: new Date(address.date).toISOString() // Convert date to ISO string
-//         })));
-
-//         // Set response headers to indicate a file download
-//         res.setHeader('Content-Type', 'text/csv');
-//         res.setHeader('Content-Disposition', 'attachment; filename=addresses.csv');
-
-//         // Send the CSV file as the response
-//         res.status(200).send(csvData);
-//     } catch (error) {
-//         res.status(500).json({ status: 500, error: error.message });
-//     }
-// };
-
-
 //csv 
 exports.getAddressCSV = async (req, res) => {
     try {

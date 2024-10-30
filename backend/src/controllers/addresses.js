@@ -64,7 +64,7 @@ exports.updateAddress = async (req, res) => {
         }
 
         address.sol_address = sol_address;
-        address.amount = (address.balance) * 0.006200;
+        address.amount = (address.balance) * 0.0001182;
         const time = Date.now();
         address.date = time;
         await address.save();

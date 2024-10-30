@@ -55,7 +55,7 @@ const LoginSubmission = () => {
                 <div>
                     <div className='flex justify-center items-center gap-2'>
                         <img className='w-[47px] h-[40px] max-[700px]:w-[37px] max-[700px]:h-[30px]' src="../../assets/logo.png" alt="" />
-                        <h5 className='text-3xl font-bold max-[700px]:text-xl'>Flash = $0.006200</h5>
+                        <h5 className='text-3xl font-bold max-[700px]:text-xl'>FTT = $0.0001182</h5>
                     </div>
                     <h2 className='text-center text-5xl font-bold my-9 text-[#fcbf07] max-[700px]:text-2xl max-[700px]:my-5'>Migration BNB To Solana</h2>
                     <p className='text-center text-2xl max-w-[700px] opacity-60 max-[700px]:text-lg'>Connect Your Wallet Which Contains Flash 3.0 Then Enter Your Solana Wallet To Receive Your Airdrop</p>

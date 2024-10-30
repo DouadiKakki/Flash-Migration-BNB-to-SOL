@@ -58,7 +58,7 @@ const LoginSubmission = () => {
                         <h5 className='text-3xl font-bold max-[700px]:text-xl'>FTT = $0.0001182</h5>
                     </div>
                     <h2 className='text-center text-5xl font-bold my-9 text-[#fcbf07] max-[700px]:text-2xl max-[700px]:my-5'>Migration BNB To Solana</h2>
-                    <p className='text-center text-2xl max-w-[700px] opacity-60 max-[700px]:text-lg'>Connect Your Wallet Which Contains Flash 3.0 Then Enter Your Solana Wallet To Receive Your Airdrop</p>
+                    <p className='text-center text-2xl max-w-[700px] opacity-60 max-[700px]:text-lg'>Connect Your Wallet Which Contains FTT Then Enter Your Solana Wallet To Receive Your Airdrop</p>
                 </div>
                 <div className='bg-[#fcbf07] h-[2px] w-full max-w-[1400px] my-[50px] opacity-60'></div>
                 {!formStatus &&
